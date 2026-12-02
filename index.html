@@ -116,7 +116,7 @@ dl.d dt{color:var(--mute)}dl.d dd{margin:0;word-break:break-word}
 #bg{position:fixed;inset:0;z-index:-1;display:none}
 #bg i{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 2s}
 #bg i.on{opacity:1}
-#bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0002 0,color-mix(in srgb,var(--bg) 35%,transparent) 50%,color-mix(in srgb,var(--bg) 62%,transparent))}
+#bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 40%,transparent) 0,color-mix(in srgb,var(--bg) 48%,transparent) 50%,color-mix(in srgb,var(--bg) 72%,transparent))}
 body.inapp #bg{display:block}body.inapp{background:transparent}html{background:var(--bg)}
 header{background:color-mix(in srgb,var(--panel) 85%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
 header h1{display:flex;align-items:center;gap:10px}header h1 img{height:34px;width:34px;border-radius:8px}
@@ -1319,7 +1319,7 @@ async function loadUsers(){
 }
 
 /* ---------- arranque ---------- */
-const FONDOS=['arandano','pimiento','palto','esparrago'];let fi=0,ft=null;
+const FONDOS=['campo','tractor','arandanos','siembra'];let fi=0,ft=null;
 function bgStart(){document.body.classList.add('inapp');const el=[...document.querySelectorAll('#bg i')];
  const set=(e,n)=>e.style.backgroundImage='url(fondos/'+n+'.jpg)';set(el[0],FONDOS[0]);el[0].classList.add('on');
  if(ft||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
